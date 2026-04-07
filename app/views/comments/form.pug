@@ -1,0 +1,4 @@
+form(method="post", action=`/articles/${article._id}/comments`)
+  input(type="hidden", name="_csrf", value=csrf_token)
+  textarea(name="body", required=true)
+  button(type="submit") Add Comment
